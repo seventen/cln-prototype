@@ -1,0 +1,83 @@
+{
+  "organization": {
+    "name": "Example Library",
+    "organizationUrl": "https://example.myturn.com/library",
+    "organizationWebsite": "example.myturn.com",
+    "email": "contact@example.com",
+    "logoUrl": "https://example.myturn.com/logo.png",
+    "location": {
+      "locationId": "5847",
+      "locationName": "Main Library"
+    },
+    "support": {
+      "email": "support@example.com",
+      "website": "example.myturn.com"
+    }
+  },
+  "language": {
+    "defaultLanguage": "en",
+    "defaultKeyboard": "en",
+    "allowedLanguages": [
+      "en",
+      "is"
+    ],
+    "allOurLanguages": [
+      "sv",
+      "en",
+      "fr",
+      "de",
+      "is",
+      "pl",
+      "pt",
+      "es",
+      "no",
+      "da",
+      "nl-BE"
+    ]
+  },
+  "contact": {
+    "email": "support@example.com",
+    "website": "example.myturn.com"
+  },
+  "theme": {
+    "primaryLight": "#BEDCCA",
+    "primaryMedium": "#009E77",
+    "primaryDark": "#28544E",
+    "returnLight": "#F9DEC1",
+    "returnMedium": "#E69944",
+    "reservedLight": "#C9E1FF",
+    "reservedMedium": "#97ADFF",
+    "inUseLight": "#DEDEDE",
+    "inUseMedium": "#BDBDBD",
+    "selectionAddedMedium": "#B987F7"
+  },
+  "pages": {
+    "borrowThankyou": {
+      "image": "https://example.myturn.com/images/borrow-thankyou.jpg"
+    },
+    "guest": {
+      "image": "https://example.myturn.com/images/guest.jpg"
+    },
+    "home": {
+      "image": "https://example.myturn.com/images/home.jpg"
+    },
+    "login": {
+      "image": "https://example.myturn.com/images/login.jpg"
+    },
+    "needHelp": {
+      "image": "https://example.myturn.com/images/need-help.jpg"
+    },
+    "resetPassword": {
+      "image": "https://example.myturn.com/images/reset-password.jpg"
+    },
+    "returnThankyou": {
+      "image": "https://example.myturn.com/images/return-thankyou.jpg"
+    },
+    "signup": {
+      "image": "https://example.myturn.com/images/signup.jpg"
+    },
+    "ups": {
+      "image": "https://example.myturn.com/images/ups.jpg"
+    }
+  }
+}
